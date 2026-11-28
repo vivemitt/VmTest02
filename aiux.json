@@ -1,0 +1,14 @@
+{
+  "name": "Employee 360",
+  "projectId": "x_labgj_employee_3_employee_360",
+  "basename": "employee-360",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}

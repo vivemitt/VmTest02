@@ -1,0 +1,15 @@
+{
+  "scope": "x_labgj_employee_3",
+  "scopeId": "c20c8b44083be8470dca6afeee64bf93",
+  "name": "Employee 360",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
